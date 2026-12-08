@@ -20,7 +20,7 @@ with (sync_playwright() as playwright):
 
     expect(page).to_have_url("https://nikita-filonov.github.io/qa-automation-engineer-ui-course/#/dashboard")
     dashboard_title = page.locator('//h6[@data-testid="dashboard-toolbar-title-text"]')
-    expect(dashboard_title).to_be_visible
+    expect(dashboard_title).to_be_visible()
     expect(dashboard_title).to_have_text('Dashboard')
 
     page.wait_for_timeout(3000)
